@@ -1,0 +1,9 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "ng-demo",
+    "compatibility_date": "2026-12-24",
+    "assets": {
+        "directory": "./dist/ng-demo/browser",
+        "not_found_handling": "single-page-application"
+    }
+}
